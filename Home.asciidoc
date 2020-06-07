@@ -1,0 +1,23 @@
+# React Typescript Project using System JS
+> ### Many of the programmers are still struggling with the initial boot time of the React Typescript Project with webpack. It takes a lot of time which causes a big problem when it comes to implementing a very small code (Basically with those programmers who have really less RAM). (And sometimes it is happening because due to customization of webpack configuration and because of that the programmers need to restart the application on multiple occasions.)
+
+
+> ### But aren’t we forgetting something. Dude we are working for Web based applications which can directly run on browsers. So why are we wasting our time in webpack and other stuff?
+
+> ### Mainly for the reason that we can write best implementation of the code and really less garbage in the code.
+
+> ### But do you guys really think its happening?
+
+> ### Well I don’t know if you guys like it but definitely I am not happy with it. Since because of reason I have discussed in the beginning multiple times I have to restart the application and I don’t have enough time to look through any vulnerabilities in the code or make it efficient.
+
+> ### So I have come up with a plan to look for the solution to it. And then I came across various online IDEs(or editors). One of them is stackblitz(in which you can do React Typescript directly on browser) which is again using webpack in the backend. It seems to me a good solution for sometime until I got offline due to my internet issues and then I realized it is not that reliable and I looked to some other solutions.
+
+> ## Then I found React Typescript in Plunker which was using System JS. As I wanted to use it offline. I downloaded the whole code and ran it in my localhost and you know what it was good. It was definitely better situation. I was able to run React Typescript project very independantly. Without any initial boot delays. Without my laptop getting hanged. And I was completely filled with joy. (One more thing it does work offline but not because all packages installed in local but basically because all the packages are cached once you had internet.)
+
+> ## But unfortunately it didn’t stay for longer. There were many things which I faced later which was not a very huge problem and I can work around that but still I thought it can be better.**
+
+
+> ## The problem was until React 15 it works great. As it is a stabilized version which has react js file without `module.exports`. For React 16, which is still in development version it doesn’t work. In case you are not able to get react typescript system js boilerplate from plunker you can find my github repo(https://github.com/React-Typescript-System-JS-Boilerplate/boilerplate) which will have all is need to start react typescript system js project.
+
+
+> ## So I am starting a Project which should also be able to work with React 16. Basically what I am going to try, I am going to configure system js so that it can accept files as js when called without extension. Basically this is just an idea. I don’t know if it is going to work. But definitely I am open for suggestions which will make life easier. Please do comment. In case you want to make your own boilerplate you can refer from this url https://scotch.io/courses/getting-started-with-angular/systemjs
